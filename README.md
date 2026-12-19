@@ -28,6 +28,7 @@ Please cite the DOI version of each work.
 - **Phishing website URL detection using text classification: A reproducible notebook and feature-extraction pipeline** (2026). Preprint. DOI: [10.5281/zenodo.25366683](https://doi.org/10.5281/zenodo.25366683) — [Code](https://github.com/Paulakinpelu/phishing-websites-urls-detection-using-text-classification)
 - **National Rail data analysis and forecasting: A reproducible analysis of 31,653 records** (2026). Preprint. DOI: [10.5281/zenodo.25366733](https://doi.org/10.5281/zenodo.25366733) — [Code](https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting)
 - **Face detection using OpenCV in Python: A tested headless command-line implementation** (2026). Preprint. DOI: [10.5281/zenodo.25366773](https://doi.org/10.5281/zenodo.25366773) — [Code](https://github.com/Paulakinpelu/face_detection_using_opencv_python)
+- **Building Trust in Nigeria's Elections** (2026). Preprint. DOI: [10.5281/zenodo.25418501](https://doi.org/10.5281/zenodo.25418501)
 
 ## Stated results
 
@@ -101,6 +102,14 @@ Other works — no accuracy/F1 is claimed until a verified labelled evaluation i
   doi = {10.5281/zenodo.25366773},
   url = {https://doi.org/10.5281/zenodo.25366773}
 }
+
+@misc{akinpelu2026nigeriaelections,
+  author = {Akinpelu, Paul},
+    title = {Building Trust in Nigeria's Elections},
+      year = {2026},
+        doi = {10.5281/zenodo.25418501},
+          url = {https://doi.org/10.5281/zenodo.25418501}
+}          
 ```
 
 </details>

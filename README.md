@@ -1,4 +1,4 @@
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-Paulakinpelu-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Paulakinpelu)
+[![Sponsoron GitHub](https://img.shields.io/badge/Sponsor-Paulakinpelu-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Paulakinpelu)
 
 # Paul Akinpelu
 
@@ -48,9 +48,9 @@ Sponsor this work: https://github.com/sponsors/Paulakinpelu
 ## Selected publications
 
 - Akinpelu, P. (2026). *Building Trust in Nigeria's Elections*. Zenodo. https://doi.org/10.5281/zenodo.25418501
-- Akinpelu, P. (2026). *National Rail Data Analysis and Forecasting Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25418057
+- Akinpelu, P. (2026). *National Rail Data Analysis and Forecasting Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366733
 - Akinpelu, P. (2026). *Phishing Website URL Detection Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366683
-- Akinpelu, P. (2026). *Face Mask Detection Using Deep Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366802
+- Akinpelu, P. (2026). *Face Detection Using Deep Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366773
 - Akinpelu, P. (2026). *Fraud Detection in Financial Transactions Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25266493
 - Akinpelu, P. (2026). *Preserving Nigeria's cultural heritage using topic modelling*. Zenodo. https://doi.org/10.5281/zenodo.24963699
 - Akinpelu, P. (2026). *Nigeria Cultural Heritage Datasets*. Zenodo. https://doi.org/10.5281/zenodo.24664669

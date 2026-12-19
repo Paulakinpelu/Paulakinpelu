@@ -34,7 +34,8 @@ Sponsor this work: https://github.com/sponsors/Paulakinpelu
 - **Phishing Websites URLs Detection** — text-classification approach to detecting phishing URLs. https://github.com/Paulakinpelu/phishing-websites-urls-detection-using-text-classification
 - **Nigeria Cultural Heritage Topic Modelling** — BERTopic and LDA analysis of Nigerian cultural-heritage text. https://github.com/Paulakinpelu/Nigeria-Cultural-Heritage-Topic-Modelling-using-BERTopic-LDA
 - **National Rail Data Analysis and Forecasting** — analysis and forecasting of UK National Rail data. https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting
-- **AI Fairness** — resources for identifying and mitigating bias in machine-learning models. https://github.com/Paulakinpelu/AI_fairness
+- **AI Fairness Checker** — interactive tool for checking fairness in AI systems, with grouped fairness metrics and plain-English explanations. https://github.com/Paulakinpelu/AI_fairness · Live: https://paulakinpelu.github.io/AI_fairness/
+- **Recommender Systems for E-commerce** — interactive demonstration of personalised product recommendations for online shopping. https://github.com/Paulakinpelu/recommender-systems-ecommerce · Live: https://paulakinpelu.github.io/recommender-systems-ecommerce/
 
 ## Contact
 

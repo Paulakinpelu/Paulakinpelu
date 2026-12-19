@@ -14,6 +14,12 @@ If my open-source research, datasets or tools are useful to you, please consider
 
 Sponsorship helps keep projects such as the INEC Election Monitor, phishing-URL detection, Nigeria cultural-heritage topic modelling, National Rail analysis and AI fairness resources maintained and openly available. Election figures in the monitor are provisional only; only INEC declares official results.
 
+### Support note
+
+I respectfully invite [@MozillaFoundation](https://github.com/MozillaFoundation) and [@opencollective](https://github.com/opencollective), and name NLnet Foundation, NEDO Consortium (Dataphyte, Yiaga Africa, BudgIT, CJID, DEAN Initiative), FLOSS/fund, and Open Technology Fund, as potential funding and collaboration partners for INEC Election Monitor open-source verification. This is an invitation to consider supporting or collaborating on independent, open-source verification work; it does not imply any existing partnership or endorsement.  The work uses official INEC data only. Any figures shown are provisional only, and only INEC declares official results. 
+
+Sponsor this work: https://github.com/sponsors/Paulakinpelu
+
 ## Research interests
 
 - Machine learning and explainable AI (XAI)

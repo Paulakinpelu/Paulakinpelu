@@ -43,3 +43,29 @@ Sponsor this work: https://github.com/sponsors/Paulakinpelu
 - GitHub: https://github.com/Paulakinpelu
 - Sponsor: https://github.com/sponsors/Paulakinpelu
 - ORCID: https://orcid.org/0009-0007-4489-5642
+- LinkedIn: https://www.linkedin.com/in/paul-a-8a91b820/
+
+## Selected publications
+
+- Akinpelu, P. (2026). *Building Trust in Nigeria's Elections*. Zenodo. https://doi.org/10.5281/zenodo.25418501
+- Akinpelu, P. (2026). *National Rail Data Analysis and Forecasting Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25418057
+- Akinpelu, P. (2026). *Phishing Website URL Detection Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366683
+- Akinpelu, P. (2026). *Face Mask Detection Using Deep Learning*. Zenodo. https://doi.org/10.5281/zenodo.25366802
+- Akinpelu, P. (2026). *Fraud Detection in Financial Transactions Using Machine Learning*. Zenodo. https://doi.org/10.5281/zenodo.25266493
+- Akinpelu, P. (2026). *Preserving Nigeria's cultural heritage using topic modelling*. Zenodo. https://doi.org/10.5281/zenodo.24963699
+- Akinpelu, P. (2026). *Nigeria Cultural Heritage Datasets*. Zenodo. https://doi.org/10.5281/zenodo.24664669
+
+### How to cite
+
+Please cite the DOI for the work you use. A BibTeX file covering all seven works is available at https://paulakinpelu.github.io/publications.bib and the full list, with citation guidance, is at https://paulakinpelu.github.io/publications.html
+
+```bibtex
+@misc{akinpelu2026building,
+  author    = {Akinpelu, Paul},
+  title     = {Building Trust in Nigeria's Elections},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25418501},
+  url       = {https://doi.org/10.5281/zenodo.25418501}
+}
+```

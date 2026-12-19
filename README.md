@@ -16,7 +16,7 @@ Homepage: https://paulakinpelu.github.io/
 
 ## Education
 
-- MSc Artificial Intelligence (Merit), University of Salford (2024–2025)
+- MSc Artificial Intelligence, University of Salford (2024–2025)
 
 ## Publications and datasets
 

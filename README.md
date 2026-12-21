@@ -36,6 +36,7 @@ Sponsor this work: https://github.com/sponsors/Paulakinpelu
 - **National Rail Data Analysis and Forecasting** — analysis and forecasting of UK National Rail data. https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting
 - **AI Fairness Checker** — interactive tool for checking fairness in AI systems, with grouped fairness metrics and plain-English explanations. https://github.com/Paulakinpelu/AI_fairness · Live: https://paulakinpelu.github.io/AI_fairness/
 - **Recommender Systems for E-commerce** — interactive demonstration of personalised product recommendations for online shopping. https://github.com/Paulakinpelu/recommender-systems-ecommerce · Live: https://paulakinpelu.github.io/recommender-systems-ecommerce/
+- **Africa  Cultural  Heritage  Explorer**  -  Nigerian  cultural  heritage  web  app.  https://github.com/Paulakinpelu/africa-cultural-heritage-explorer  Live:  https://paulakinpelu.github.io/africa-cultural-heritage-explorer/
 
 ## Contact
 
